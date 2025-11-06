@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web.application</title>
+</head>
+<body>
+   <h1 id="heading">"this is heading"</h1>
+   <p tag="para">"darling prabhas"</p>
+   <div class="class-1">hello</div>
+   <div class="class-2">hiii</div>
+   <div class="class-3">haaa</div>
+   <button onclick="changeColor('red')" id="btn">aishu click</button>
+   <button onclick="changeColor('green')" id="btn">click aishu</button>
+   <button onclick="changeColor('lightblue')" id="btn">clickme</button>
+   <button onclick="aishu('orange')" id="btn">aishu</button>
+
+<script>
+let elem_id=document.getElementById("heading");
+document.body.style.backgroundColor="gray";
+let paras=document.querySelectorAll("p");
+paras.forEach(p => {
+    p.style.color="blue";
+});
+function changeColor (color) {
+    document.body.style.backgroundColor = color;
+}
+ function changeColor (color) {
+     document.body.style.backgroundColor = color;
+}
+ function changeColor (color) {
+     document.body.style.backgroundColor = color;
+ }
+function aishu(orange) {
+    const p = document.querySelector("p");
+    p.style.color = orange;
+ }
+ let ele=document.querySelector(".class-1");
+ ele.style.color="yellow";
+ 
+ var darling=document.querySelector(".class-2");
+ darling.style.color="brown";
+ 
+ function chinni(gold) {
+    const h1 = document.querySelector("h1");
+    h1.style.color = gold;
+ }
+</script>
+</body>
+</html> 
